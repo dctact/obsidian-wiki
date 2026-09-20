@@ -1,7 +1,12 @@
 .env
+.env.bak
 .DS_Store
 *.pyc
 __pycache__/
+
+# Skill creator benchmark/review workspaces
+.skills/*-workspace/
+.skills/packages/
 
 # Agent skill symlinks (created by setup.sh) — these are just pointers to .skills/
 # We track them so cloners get the symlinks too, but if your git doesn't
